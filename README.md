@@ -1,8 +1,8 @@
-# Mengistu Personal Dealer Platform
+# Dealer Marketplace
 
-A personal dealer web application for browsing verified real estate rentals & sales and vehicle sales, saving favorites, submitting viewing/buying requests, scheduling appointments, and managing listings through a role-protected admin panel.
+Dealer Marketplace is a full-stack real estate and vehicle marketplace for a client, for browsing verified real estate rentals & sales and vehicle sales, saving favorites, submitting viewing/buying requests, scheduling appointments, and managing listings through a role-protected admin panel.
 
-Final pricing and deal agreements happen directly with Mengistu by phone, WhatsApp, email, or in-person appointment — there is intentionally no in-app bidding or online price negotiation chat.
+Final pricing and deal agreements happen directly with the dealer by phone, WhatsApp, email, or in-person appointment — there is intentionally no in-app bidding or online price negotiation chat.
 
 ---
 
